@@ -4,6 +4,8 @@
 
 An unofficial command-line tool that syncs your [Millie (밀리의서재)](https://www.millie.co.kr) e-book highlights to [Readwise](https://readwise.io).
 
+📝 Read the story behind this project: [Moving 1,677 Millie highlights to Readwise (Korean)](https://sunforest3.tistory.com/15)
+
 > [!WARNING]
 > This project is not affiliated with, endorsed by, or supported by Millie (KT Millie Co., Ltd.) or Readwise, Inc. It relies on undocumented web APIs that may change without notice. Use it only with your own account and at your own risk.
 
