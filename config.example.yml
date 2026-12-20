@@ -1,0 +1,5 @@
+millie:
+  username: ""   # Millie ID or phone number (ID/PW login only, not SNS login)
+  password: ""
+readwise:
+  token: ""      # https://readwise.io/access_token
