@@ -76,7 +76,7 @@ readwise:
 | `readwise.token` | Access token from [readwise.io/access_token](https://readwise.io/access_token) |
 
 > [!IMPORTANT]
-> `config.yml` holds your credentials. It is listed in `.gitignore`. Never commit or share it.
+> `config.yml` stores your Millie password in **plain text**. It is listed in `.gitignore`, but keep its permissions restricted with `chmod 600 config.yml` so that other users and programs on the same machine cannot read it. Never commit or share it.
 
 ## Usage
 
@@ -124,6 +124,7 @@ Local files created at runtime:
 - Highlights from the "종이책 문장" (paper book sentences) section are not synced.
 - Highlights are hard to delete permanently in Readwise. Run `--dry-run` before your first sync.
 - Changes to Millie's website may break the tool without notice.
+- This tool uses Millie's undocumented internal APIs, not an official integration. It was built for personal backup of your own highlights. Review Millie's and Readwise's terms of service before use.
 
 ## Disclaimer
 

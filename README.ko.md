@@ -76,7 +76,7 @@ readwise:
 | `readwise.token` | [readwise.io/access_token](https://readwise.io/access_token)에서 발급한 토큰 |
 
 > [!IMPORTANT]
-> `config.yml`에는 계정 정보가 저장됩니다. 이 파일은 `.gitignore`에 포함되어 있으며, 절대 커밋하거나 공유하지 마십시오.
+> `config.yml`에는 밀리의서재 비밀번호가 **평문**으로 저장됩니다. 이 파일은 `.gitignore`에 포함되어 있으나, 같은 컴퓨터의 다른 사용자나 프로그램이 읽을 수 없도록 `chmod 600 config.yml`로 권한을 제한하십시오. 절대 커밋하거나 공유하지 마십시오.
 
 ## 사용법
 
@@ -124,6 +124,7 @@ Done: 1677 new highlights from 35 books
 - "종이책 문장" 항목은 동기화되지 않습니다.
 - Readwise에서는 하이라이트를 영구 삭제하기 어렵습니다. 첫 동기화 전에 `--dry-run`으로 확인하십시오.
 - 밀리의서재 웹사이트가 변경되면 예고 없이 동작하지 않을 수 있습니다.
+- 이 도구는 공식 연동이 아니라 밀리의서재 웹사이트가 내부적으로 사용하는 비공개 API를 활용합니다. 본인 하이라이트의 개인 백업 용도로 제작되었으며, 사용 전 밀리의서재 및 Readwise 이용약관을 확인하십시오.
 
 ## 면책 조항
 
